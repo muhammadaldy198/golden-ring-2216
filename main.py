@@ -1,9 +1,9 @@
 import os
 
-# Reserve class: cheese-skirt ring, dairy/tang axis vs counting pork/heat.
+# Challenger class: cheese-skirt ring; the feta is the mold, fat, and salt.
 TEXT = (
-    "Crumble feta into a sizzling ring, crack one egg into its salty "
-    "center, and cover 2 minutes: the cheese crisps into tangy golden "
+    "Crumble 1/4 cup feta into a sizzling ring, crack one egg into its "
+    "salty center, cover 2 minutes: cheese crisps into tangy golden "
     "lace around a jammy yolk that needs no salt."
 )
 
