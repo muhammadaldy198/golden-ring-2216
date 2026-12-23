@@ -1,6 +1,6 @@
 import os
 
-# Challenger class: cheese-skirt ring; the feta is the mold, fat, and salt.
+# Challenger: cheese-skirt ring; feta is mold, cooking fat, and salt in one.
 TEXT = (
     "Crumble 1/4 cup feta into a sizzling ring, crack one egg into its "
     "salty center, cover 2 minutes: cheese crisps into tangy golden "
